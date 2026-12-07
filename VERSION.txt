@@ -1,0 +1,43 @@
+
+==================================================
+                 SYBER
+       LOCAL AI CYBERSECURITY ASSISTANT
+==================================================
+
+Application Name : SYBER
+Version          : 1.0.0
+Release          : Initial Portable Release
+Build Type       : Windows One-File Executable
+Architecture     : Windows x64
+AI Backend       : Ollama Local API
+Interface        : PySide6
+Language         : Python
+
+FEATURES
+--------
+- Local Ollama model integration
+- Cybersecurity-focused AI system prompt
+- Streaming AI responses
+- Conversation history using SQLite
+- Markdown and code rendering
+- Floating animated avatar
+- Optional audio effects
+- Response time display
+- Frameless, resizable interface
+
+REQUIREMENTS
+------------
+- Windows 10 or Windows 11
+- Ollama installed and running
+- At least one Ollama model installed
+
+DEFAULT OLLAMA ADDRESS
+----------------------
+http://localhost:11434
+
+PORTABLE DATA
+-------------
+Application conversations and database are stored
+in the user's application data directory.
+
+==================================================
