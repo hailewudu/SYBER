@@ -5,7 +5,7 @@
 
 SYBER is a customizable desktop AI chatbot built with Python, PySide6, and Ollama. It provides a modern graphical interface for interacting with locally hosted Large Language Models (LLMs).
 
-Its behaviour, personality, role, and area of expertise can be customized by modifying its embedded system prompt, allowing SYBER to serve different purposes and workflows.
+Its behaviour, personality, role, and area of expertise can be customized by modifying its embedded system prompt (main.py line 116), allowing SYBER to serve different purposes and workflows.
 
 SYBER runs locally through Ollama, giving users control over their AI models and interactions without requiring cloud-based AI services.
 
@@ -87,7 +87,7 @@ Before running SYBER, ensure you have:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SYBER.git
+git clone https://github.com/hailewudu/SYBER.git
 cd SYBER
 ```
 
@@ -199,23 +199,7 @@ SYBER is designed to communicate with locally hosted Ollama models.
 
 ---
 
-## Intended Use
 
-SYBER is designed as an AI productivity assistant for:
-
-- Cybersecurity learning and research
-- Network security and administration
-- Authorized penetration testing
-- Vulnerability assessment
-- Linux and Windows troubleshooting
-- Digital forensics
-- Security operations and incident response
-- Python and security automation
-- Capture The Flag (CTF) environments
-
-Use SYBER responsibly and only perform security testing on systems you own or are explicitly authorized to assess.
-
----
 
 ## Version
 
@@ -229,7 +213,7 @@ See [VERSION.txt](VERSION.txt) for version information.
 
 ## Author
 
-Developed as a local AI cybersecurity assistant project.
+Haileamlak Wudu Alene
 
 ---
 
@@ -237,4 +221,3 @@ Developed as a local AI cybersecurity assistant project.
 
 This project is currently provided for educational and development purposes.
 
-A formal open-source license can be added when the project licensing terms are decided.
