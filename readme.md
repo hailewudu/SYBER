@@ -1,11 +1,13 @@
 
-# SYBER – Local AI Cybersecurity Assistant
+# SYBER – Local AI Assistant
 
-**Your local AI assistant for cybersecurity professionals.**
+**Your AI assistant. Your models. Your way.**
 
-SYBER is a desktop AI chatbot built with Python, PySide6, and Ollama. It provides a modern graphical interface for interacting with locally hosted Large Language Models (LLMs), with a focus on cybersecurity, ethical hacking, system administration, and defensive security.
+SYBER is a customizable desktop AI chatbot built with Python, PySide6, and Ollama. It provides a modern graphical interface for interacting with locally hosted Large Language Models (LLMs).
 
-SYBER runs locally through Ollama, allowing users to interact with AI models without relying on cloud-based AI services.
+Its behaviour, personality, role, and area of expertise can be customized by modifying its embedded system prompt, allowing SYBER to serve different purposes and workflows.
+
+SYBER runs locally through Ollama, giving users control over their AI models and interactions without requiring cloud-based AI services.
 
 ---
 
@@ -14,7 +16,7 @@ SYBER runs locally through Ollama, allowing users to interact with AI models wit
 - **Local AI Integration:** Connects to Ollama running on your machine.
 - **Model Management:** Automatically discovers and lists locally installed Ollama models.
 - **AI Chat:** Real-time streaming responses from selected models.
-- **Cybersecurity Assistant:** Designed to assist with networking, penetration testing in authorized environments, vulnerability assessment, digital forensics, incident response, and defensive security.
+- **Customizable AI Behaviour:** Modify the embedded system prompt to define the assistant's identity, role, personality, instructions, and expertise.
 - **Markdown Rendering:** Supports formatted text, headings, tables, and syntax-highlighted code.
 - **Conversation History:** Stores conversations locally using SQLite.
 - **Animated Avatar:** Supports custom GIF animations for different assistant states.
@@ -26,6 +28,7 @@ SYBER runs locally through Ollama, allowing users to interact with AI models wit
 ---
 
 ## Technology Stack
+
 
 | Technology | Purpose |
 |---|---|
